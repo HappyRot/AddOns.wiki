@@ -6,7 +6,7 @@
 ![](https://i.imgur.com/9zAQr5c.png) <br/>
 
 **3.** Paste the Github URL (https://github.com/HappyRot/AddOns) and press import. Then press "Install"
-![](https://i.imgur.com/ZlyKtpe.png) <br/>
+![](https://i.imgur.com/OK3uKA0.png) <br/>
 
 **4.** That's it! WowUp will allow you to automatically update HeroRotation with all the rest of your addons :)
 
@@ -32,7 +32,7 @@
 **4.** Delete the .txt from the file name so it reads "InitialSetup.bat". Double click the file. <br/>
 
 **5.** Click OK <br/>
-![](https://i.imgur.com/ajS3Aiv.png) <br/>
+![](https://i.imgur.com/aDObz8k.png) <br/>
 
 **6.** If the following error message pops up click on Checkout <br/>
 ![](https://i.imgur.com/PizvO4h.png) <br/>
@@ -63,7 +63,7 @@ The manual method above will work to update if you wish. But there is a slightly
 **4.** Input the following settings. Then click OK <br/>
 Url of repository: `https://github.com/HappyRot/AddOns/trunk` <br/>
 Checkout directory: _YourBaseWoWdirectory_`\_retail_\Interface\AddOns\` <br/>
-![](https://i.imgur.com/ajS3Aiv.png) <br/>
+![](https://i.imgur.com/aDObz8k.png) <br/>
 
 **5.** If the following error message pops up click on Checkout <br/>
 ![](https://i.imgur.com/PizvO4h.png) <br/>
