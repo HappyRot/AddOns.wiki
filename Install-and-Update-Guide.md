@@ -1,6 +1,6 @@
 ## First Install Option 1:
 ### WoWUp Initial Setup
-**1.** Download and install WoWUp (https://wowup.io/)
+**1.** Download and install "WoWUp with Curseforge" (https://wowup.io/)
 
 **2.** Using the WoWUP addon click "Get Addons" and then "Install from URL"
 ![](https://i.imgur.com/9zAQr5c.png) <br/>
